@@ -1,0 +1,1886 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFT Marketplace</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        body {
+            background: #0b0b0b;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 90%;
+            margin: auto;
+            padding: 25px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            width: 50px; 
+            height: 50px;
+            object-fit: cover;
+            border-radius: 50%; 
+        }
+
+        .logo h2 {
+            font-size: 38px; 
+            font-weight: 700;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 17px;
+            transition: .3s;
+        }
+
+        nav ul li a:hover {
+            color: #a259ff;
+        }
+
+        .menu {
+            display: none;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            width: 90%;
+            margin: 70px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 80px;
+        }
+
+        .left {
+            flex: 1;
+        }
+
+        .left h1 {
+            font-size: 65px;
+            line-height: 80px;
+            font-weight: 700;
+        }
+
+        .left p {
+            margin-top: 30px;
+            color: #d6d6d6;
+            line-height: 32px;
+            font-size: 20px;
+        }
+
+        button.get-started {
+            margin-top: 35px;
+            background: #a259ff;
+            color: #fff;
+            border: none;
+            padding: 18px 45px;
+            border-radius: 15px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        button.get-started:hover {
+            background: #8b3dff;
+            transform: scale(1.05);
+        }
+
+        .counter {
+            display: flex;
+            gap: 60px;
+            margin-top: 50px;
+        }
+
+        .counter h2 {
+            font-size: 34px;
+        }
+
+        .counter p {
+            margin-top: 5px;
+            font-size: 18px;
+        }
+
+        .right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 420px;
+            background: #2b2b2b;
+            border-radius: 25px;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-text {
+            padding: 25px;
+        }
+
+        .card-text h2 {
+            font-size: 30px;
+        }
+
+        .card-text p {
+            margin-top: 12px;
+            color: #ddd;
+        }
+
+        /* NFT Wrapper Components */
+        .nft-marketplace-wrapper {
+            background-color: #0b0b0b;
+            color: #ffffff;
+            padding: 40px 5%;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .nft-container {
+            width: 100%;
+            max-width: 1050px;
+        }
+
+        /* NFT Collections Grid */
+        .nft-collections-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .nft-collection-card {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .nft-main-img {
+            width: 100%;
+            aspect-ratio: 1;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        .nft-thumbnails {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .nft-thumb-img {
+            width: 100%;
+            aspect-ratio: 1;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        .nft-more-badge {
+            width: 100%;
+            aspect-ratio: 1;
+            background-color: #a259ff;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .nft-collection-info {
+            margin-top: 5px;
+        }
+
+        .nft-collection-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .nft-author-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nft-author-avatar {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .nft-author-name {
+            font-size: 16px;
+            color: #ffffff;
+        }
+
+        /* Header Section */
+        .nft-header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 40px;
+        }
+
+        .nft-header-title-box h2 {
+            font-size: 38px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .nft-header-title-box p {
+            font-size: 22px;
+            color: #cccccc;
+            font-weight: 400;
+        }
+
+        .nft-btn-view-rankings {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 40px;
+            border: 2px solid #a259ff;
+            background: transparent;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .nft-btn-view-rankings:hover {
+            background-color: rgba(162, 89, 255, 0.1);
+        }
+
+        .nft-btn-icon {
+            width: 20px;
+            height: 20px;
+            stroke: #a259ff;
+            fill: none;
+            stroke-width: 2;
+        }
+
+        /* Creators Grid Section */
+        .nft-creators-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            width: 100%;
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        .nft-creator-card {
+            background-color: #2b2b2b;
+            border-radius: 20px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+            text-decoration: none;
+        }
+
+        .nft-creator-card:hover {
+            transform: scale(1.03);
+            background-color: #3b3b3b;
+        }
+
+        .nft-rank-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 30px;
+            height: 30px;
+            background-color: #0b0b0b;
+            color: #858584;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+        }
+
+        .nft-creator-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .nft-creator-name {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .nft-creator-sales {
+            font-size: 16px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .nft-sales-label {
+            color: #858584;
+        }
+
+        .nft-sales-value {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        /* Categories Section */
+        .nft-marketplace-additional {
+            background-color: #0b0b0b;
+            color: #ffffff;
+            padding: 40px 5%;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .nft-additional-container {
+            width: 100%;
+            max-width: 1050px;
+            display: flex;
+            flex-direction: column;
+            gap: 80px;
+        }
+
+        .nft-sec-title {
+            font-size: 38px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 40px;
+        }
+
+        .nft-categories-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .nft-category-card {
+            background-color: #2b2b2b;
+            border-radius: 20px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .nft-category-card:hover {
+            transform: scale(1.03);
+        }
+
+        .nft-category-img-box {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nft-category-img-box::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .nft-category-icon {
+            width: 80px;
+            height: 80px;
+            position: relative;
+            z-index: 2;
+            opacity: 0.95;
+        }
+
+        .nft-category-name {
+            padding: 20px 30px;
+            font-size: 22px;
+            font-weight: 600;
+            color: #ffffff;
+            background-color: #2b2b2b;
+        }
+
+        /* Discover Section Style */
+        .nft-discover-wrapper {
+            display: block; 
+            clear: both;
+            width: 100%;
+            background-color: #0b0b0b;
+            padding: 60px 0;
+            box-sizing: border-box;
+        }
+
+        .nft-discover-container {
+            width: 100%;
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        .nft-discover-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 40px;
+            width: 100%;
+        }
+
+        .nft-discover-title-box h2 {
+            font-size: 38px;
+            font-weight: 600;
+            margin: 0 0 10px 0;
+            color: #ffffff;
+        }
+
+        .nft-discover-title-box p {
+            font-size: 22px;
+            color: #ffffff;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        .nft-btn-see-all {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 50px;
+            border: 2px solid #a259ff;
+            background: transparent;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            text-decoration: none;
+            box-sizing: border-box;
+        }
+
+        .nft-btn-see-all:hover {
+            background-color: rgba(162, 89, 255, 0.1);
+        }
+
+        .nft-see-all-icon {
+            width: 20px;
+            height: 20px;
+            fill: none;
+            stroke: #a259ff;
+            stroke-width: 2;
+        }
+
+        .nft-discover-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            width: 100%;
+        }
+
+        .nft-discover-card {
+            background-color: #2b2b2b;
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+            box-sizing: border-box;
+        }
+
+        .nft-discover-card:hover {
+            transform: scale(1.02);
+        }
+
+        .nft-discover-img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+        }
+
+        .nft-discover-info {
+            padding: 20px 30px 25px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .nft-discover-details h3 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #ffffff;
+            margin: 0 0 10px 0;
+        }
+
+        .nft-discover-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nft-discover-avatar {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .nft-discover-username {
+            font-size: 16px;
+            color: #ffffff;
+            font-weight: 400;
+        }
+
+        .nft-discover-price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #3b3b3b;
+            padding-top: 20px;
+        }
+
+        .nft-price-col {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .nft-price-label {
+            font-size: 12px;
+            color: #858584;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 400;
+        }
+
+        .nft-price-val {
+            font-size: 16px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nft-price-col.right {
+            align-items: flex-end;
+        }
+
+        /* Auction Section Style */
+        .nft-auction-container {
+            background-color: #000000;
+            padding: 40px 20px;
+            color: #ffffff;
+            max-width: 1200px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+
+        .nft-hero-card {
+            position: relative;
+            width: 100%;
+            border-radius: 24px;
+            overflow: hidden;
+            aspect-ratio: 16 / 10;
+            display: flex;
+            align-items: flex-end;
+            box-sizing: border-box;
+        }
+
+        .nft-bg-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .nft-hero-card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .nft-overlay-content {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 40px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.2) 60%, rgba(0, 0, 0, 0) 100%);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            box-sizing: border-box;
+        }
+
+        .nft-left-col {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .artist-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: rgba(30, 30, 30, 0.75);
+            padding: 8px 16px;
+            border-radius: 30px;
+        }
+
+        .artist-avatar {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .artist-name {
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .nft-title {
+            font-size: 48px;
+            font-weight: 700;
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+
+        .btn-see-nft {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background-color: #ffffff;
+            color: #000000;
+            padding: 14px 28px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.2s ease;
+        }
+
+        .btn-see-nft:hover {
+            transform: scale(1.03);
+        }
+
+        .icon-eye {
+            color: #a259ff;
+        }
+
+        .countdown-card {
+            background-color: rgba(30, 30, 30, 0.65);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 24px;
+            width: 280px;
+            box-sizing: border-box;
+        }
+
+        .countdown-label {
+            margin: 0 0 12px 0;
+            font-size: 12px;
+            color: #cccccc;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .timer-display {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .timer-block {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .timer-num {
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .timer-colon {
+            font-size: 28px;
+            font-weight: 700;
+            line-height: 1;
+            color: #ffffff;
+        }
+
+        .timer-unit {
+            font-size: 11px;
+            color: #aaaaaa;
+            margin-top: 6px;
+        }
+
+        .nft-footer-info {
+            margin-top: 40px;
+            padding-left: 10px;
+        }
+
+        .info-heading {
+            font-size: 28px;
+            font-weight: 600;
+            margin: 0 0 8px 0;
+        }
+
+        .info-subheading {
+            font-size: 16px;
+            color: #858584;
+            margin: 0;
+        }
+
+        /* Footer & Main Components Styling */
+        .nft-section-container {
+            background-color: #0b0b0b;
+            color: #ffffff;
+            padding: 40px 20px;
+            max-width: 1050px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+
+        /* How It Works Cards */
+        .how-it-works-section {
+            padding: 60px 0;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .info-card {
+            background-color: #2b2b2b;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-image-wrapper {
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card-icon {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+        }
+
+        .card-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .card-text {
+            font-size: 16px;
+            color: #cccccc;
+            line-height: 1.5;
+        }
+
+        /* Digest Banner */
+        .digest-banner-section {
+            padding: 60px 0;
+        }
+
+        .digest-banner-card {
+            background-color: #2b2b2b;
+            border-radius: 20px;
+            padding: 60px;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .banner-image-container {
+            flex: 1;
+            max-width: 425px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .banner-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .banner-content {
+            flex: 1.2;
+        }
+
+        .banner-title {
+            font-size: 38px;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+
+        .banner-subtitle {
+            font-size: 22px;
+            color: #cccccc;
+            margin-bottom: 40px;
+            line-height: 1.4;
+        }
+
+        /* Form Styles */
+        .subscribe-form {
+            position: relative;
+            display: flex;
+            background-color: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            max-width: 420px;
+            height: 60px;
+        }
+
+        .subscribe-input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            padding: 0 20px;
+            font-size: 16px;
+            color: #2b2b2b;
+            outline: none;
+        }
+
+        .subscribe-input::placeholder {
+            color: #858584;
+        }
+
+        .subscribe-button {
+            background-color: #a259ff;
+            color: #ffffff;
+            border: none;
+            border-radius: 20px;
+            padding: 0 40px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: background-color 0.2s ease;
+        }
+
+        .subscribe-button:hover {
+            background-color: #8c3ee6;
+        }
+
+        .mail-icon {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Footer Section */
+        .nft-footer {
+            border-top: 1px solid #3b3b3b;
+            padding: 40px 0 20px 0;
+            margin-top: 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1.5fr;
+            gap: 40px;
+            padding-bottom: 40px;
+        }
+
+        .footer-column {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .logo-icon {
+            width: 28px;
+            height: 28px;
+            color: #a259ff;
+        }
+
+        .logo-text {
+            font-family: monospace;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .footer-desc {
+            font-size: 16px;
+            color: #cccccc;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .community-title {
+            font-size: 16px;
+            color: #858584;
+            margin-bottom: 15px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-link {
+            color: #858584;
+            transition: color 0.2s;
+        }
+
+        .social-link:hover {
+            color: #ffffff;
+        }
+
+        .social-link svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        .footer-col-title {
+            font-family: monospace;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: #cccccc;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: #ffffff;
+        }
+
+        .footer-form {
+            margin-top: 15px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #3b3b3b;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 12px;
+            color: #858584;
+        }
+
+        /* Global Responsive Setup */
+        @media (max-width: 992px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 50px;
+            }
+
+            .left h1 {
+                font-size: 50px;
+                line-height: 65px;
+            }
+
+            .left p {
+                font-size: 18px;
+            }
+
+            .counter {
+                justify-content: center;
+            }
+
+            .nft-collections-grid,
+            .nft-categories-grid,
+            .nft-discover-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nft-creators-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .digest-banner-card {
+                flex-direction: column;
+                padding: 30px;
+                gap: 30px;
+            }
+            
+            .banner-image-container {
+                max-width: 100%;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                width: 90%;
+                padding: 20px 0;
+                position: relative;
+            }
+
+            nav {
+                gap: 0;
+            }
+
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 80px;
+                right: 0;
+                background: #2b2b2b;
+                width: 200px;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.5);
+                gap: 20px;
+                z-index: 1000;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+
+            .menu {
+                display: block;
+            }
+
+            .hero {
+                margin-top: 40px;
+            }
+
+            .left h1 {
+                font-size: 40px;
+                line-height: 55px;
+            }
+
+            .left p {
+                font-size: 16px;
+                line-height: 28px;
+            }
+
+            button.get-started {
+                width: 100%;
+            }
+
+            .counter {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .nft-header-section, .nft-discover-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .nft-hero-card {
+                aspect-ratio: auto;
+            }
+            .nft-overlay-content {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 30px;
+                padding: 20px;
+            }
+            .nft-title {
+                font-size: 32px;
+            }
+            .countdown-card {
+                width: 100%;
+            }
+            .nft-btn-see-all {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .nft-discover-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .nft-collections-grid,
+            .nft-categories-grid,
+            .nft-creators-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo h2 {
+                font-size: 24px;
+            }
+
+            .left h1 {
+                font-size: 32px;
+                line-height: 45px;
+            }
+
+            .left p {
+                font-size: 15px;
+            }
+
+            .card-text h2 {
+                font-size: 24px;
+            }
+
+            .counter h2,
+            .nft-header-title-box h2,
+            .nft-sec-title,
+            .nft-discover-title-box h2 {
+                font-size: 28px;
+            }
+        }
+    </style>    
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="shaheer.jpeg" alt="Shaheer Logo">
+            <h2>Made By Shaheer</h2>
+        </div>
+
+    </header>
+
+    <section class="hero">
+        <div class="left">
+            <h1>Discover Digital Art &amp; Collect NFTs</h1>
+            <p>
+                NFT marketplace UI created with Anima for Figma.
+                Collect, Buy and Sell art from more than 20k NFT artists.
+            </p>
+            <button class="get-started">🚀 Get Started</button>
+
+            <div class="counter">
+                <div>
+                    <h2>240k+</h2>
+                    <p>Total Sale</p>
+                </div>
+                <div>
+                    <h2>100k+</h2>
+                    <p>Auctions</p>
+                </div>
+                <div>
+                    <h2>240k+</h2>
+                    <p>Artists</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="card">
+                <img src="space walk.jpeg" alt="Space Walking">
+                <div class="card-text">
+                    <h2>Space Walking</h2>
+                    <p>Animakid</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="nft-marketplace-wrapper">
+        <div class="nft-container">
+
+            <div class="nft-header-section">
+                <div class="nft-header-title-box">
+                    <h2>Trending Collection</h2>
+                    <p>Checkout our weekly updated trending collection.</p>
+                </div>
+            </div>
+
+            <div class="nft-collections-grid">
+                <div class="nft-collection-card">
+                    <img src="bigdog.png" alt="DSGN Animals" class="nft-main-img">
+                    <div class="nft-thumbnails">
+                        <img src="glassescat.png" alt="Cat" class="nft-thumb-img">
+                        <img src="glassesbear.png" alt="Bear" class="nft-thumb-img">
+                        <div class="nft-more-badge">1025+</div>
+                    </div>
+                    <div class="nft-collection-info">
+                        <h3 class="nft-collection-title">DSGN Animals</h3>
+                        <div class="nft-author-box">
+                            <img src="smallfox.png" alt="MrFox" class="nft-author-avatar">
+                            <span class="nft-author-name">MrFox</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nft-collection-card">
+                    <img src="mashroom.png" alt="Magic Mushrooms" class="nft-main-img">
+                    <div class="nft-thumbnails">
+                        <img src="mashroom.png" alt="Mushroom 1" class="nft-thumb-img">
+                        <img src="mashroom.png" alt="Mushroom 2" class="nft-thumb-img">
+                        <div class="nft-more-badge">1025+</div>
+                    </div>
+                    <div class="nft-collection-info">
+                        <h3 class="nft-collection-title">Magic Mushrooms</h3>
+                        <div class="nft-author-box">
+                            <img src="smallmen.png" alt="Shroomie" class="nft-author-avatar">
+                            <span class="nft-author-name">Shroomie</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nft-collection-card">
+                    <img src="bigrobot.png" alt="Disco Machines" class="nft-main-img">
+                    <div class="nft-thumbnails">
+                        <img src="bigrobot.png" alt="Robot 1" class="nft-thumb-img">
+                        <img src="bigrobot.png" alt="Robot 2" class="nft-thumb-img">
+                        <div class="nft-more-badge">1025+</div>
+                    </div>
+                    <div class="nft-collection-info">
+                        <h3 class="nft-collection-title">Disco Machines</h3>
+                        <div class="nft-author-box">
+                            <img src="smallrobot.png" alt="BeKind2Robots" class="nft-author-avatar">
+                            <span class="nft-author-name">BeKind2Robots</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nft-header-section">
+                <div class="nft-header-title-box">
+                    <h2>Top Creators</h2>
+                    <p>Checkout Top Rated Creators On The NFT Marketplace</p>
+                </div>
+                <button class="nft-btn-view-rankings">
+                    <svg class="nft-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M20 12h-4M4 12h12M12 4v16M16 12l-4-4M16 12l-4 4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    View Rankings
+                </button>
+            </div>
+
+            <div class="nft-creators-grid">
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">1</span>
+                    <img src="glassesgirl.png" alt="Keepitreal" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">Keepitreal</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">2</span>
+                    <img src="glassesmen.png" alt="DigiLab" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">DigiLab</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">3</span>
+                    <img src="3.png" alt="GravityOne" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">GravityOne</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">4</span>
+                    <img src="4.png" alt="Juanie" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">Juanie</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">5</span>
+                    <img src="5.png" alt="BlueWhale" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">BlueWhale</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">6</span>
+                    <img src="6.png" alt="Mr Fox" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">Mr Fox</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">7</span>
+                    <img src="7.png" alt="Shroomie" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">Shroomie</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">8</span>
+                    <img src="8.png" alt="Robotica" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">Robotica</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">9</span>
+                    <img src="9.png" alt="RustyRobot" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">RustyRobot</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">10</span>
+                    <img src="10.png" alt="Animakid" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">Animakid</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">11</span>
+                    <img src="11.png" alt="Dotgu" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">Dotgu</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+
+                <div class="nft-creator-card">
+                    <span class="nft-rank-badge">12</span>
+                    <img src="12.png" alt="Ghiblier" class="nft-creator-avatar">
+                    <h3 class="nft-creator-name">Ghiblier</h3>
+                    <div class="nft-creator-sales">
+                        <span class="nft-sales-label">Total Sales:</span>
+                        <span class="nft-sales-value">34.53 ETH</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="nft-marketplace-additional">
+        <div class="nft-additional-container">
+            <div class="nft-categories-section">
+                <h2 class="nft-sec-title">Browse Categories</h2>
+                
+                <div class="nft-categories-grid">
+                    <div class="nft-category-card">
+                        <div class="nft-category-img-box" style="background-image: url('a1.png');">
+                            <svg class="nft-category-icon" viewBox="0 0 100 100" fill="none">
+                                <path d="M75 25C70 20 50 35 45 40C40 45 30 65 25 75C24 77 25 78 27 77C37 72 57 62 62 57C67 52 80 30 75 25Z" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M25 75L20 80" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="nft-category-name">Art</div>
+                    </div>
+
+                    <div class="nft-category-card">
+                        <div class="nft-category-img-box" style="background-image: url('b2.png');">
+                            <svg class="nft-category-icon" viewBox="0 0 100 100" fill="none">
+                                <rect x="30" y="25" width="30" height="45" rx="5" stroke="#ffffff" stroke-width="4" transform="rotate(-10 30 25)"/>
+                                <rect x="45" y="30" width="30" height="45" rx="5" stroke="#ffffff" stroke-width="4" transform="rotate(10 45 30)"/>
+                            </svg>
+                        </div>
+                        <div class="nft-category-name">Collectibles</div>
+                    </div>
+
+                    <div class="nft-category-card">
+                        <div class="nft-category-img-box" style="background-image: url('c3.png');">
+                            <svg class="nft-category-icon" viewBox="0 0 100 100" fill="none">
+                                <circle cx="35" cy="65" r="10" stroke="#ffffff" stroke-width="4"/>
+                                <circle cx="70" cy="55" r="10" stroke="#ffffff" stroke-width="4"/>
+                                <path d="M45 65V25L80 15V55" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+                                <path d="M45 35L80 25" stroke="#ffffff" stroke-width="4"/>
+                            </svg>
+                        </div>
+                        <div class="nft-category-name">Music</div>
+                    </div>
+
+                    <div class="nft-category-card">
+                        <div class="nft-category-img-box" style="background-image: url('4d.png');">
+                            <svg class="nft-category-icon" viewBox="0 0 100 100" fill="none">
+                                <path d="M25 35H35L40 25H60L65 35H75C80.5 35 85 39.5 85 45V75C85 80.5 80.5 85 75 85H25C19.5 85 15 80.5 15 75V45C15 39.5 19.5 35 25 35Z" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+                                <circle cx="50" cy="60" r="15" stroke="#ffffff" stroke-width="4"/>
+                            </svg>
+                        </div>
+                        <div class="nft-category-name">Photography</div>
+                    </div>
+
+                    <div class="nft-category-card">
+                        <div class="nft-category-img-box" style="background-image: url('e5.png');">
+                            <svg class="nft-category-icon" viewBox="0 0 100 100" fill="none">
+                                <rect x="15" y="25" width="50" height="50" rx="10" stroke="#ffffff" stroke-width="4"/>
+                                <path d="M65 40L85 30V70L65 60" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="nft-category-name">Video</div>
+                    </div>
+
+                    <div class="nft-category-card">
+                        <div class="nft-category-img-box" style="background-image: url('f6.png');">
+                            <svg class="nft-category-icon" viewBox="0 0 100 100" fill="none">
+                                <path d="M70 20L80 30L55 55L45 45L70 20Z" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+                                <path d="M25 75L45 55" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+                                <circle cx="25" cy="75" r="5" stroke="#ffffff" stroke-width="4"/>
+                            </svg>
+                        </div>
+                        <div class="nft-category-name">Utility</div>
+                    </div>
+
+                    <div class="nft-category-card">
+                        <div class="nft-category-img-box" style="background-image: url('g.7.png');">
+                            <svg class="nft-category-icon" viewBox="0 0 100 100" fill="none">
+                                <path d="M25 40H75M25 40L35 20H65L75 40M25 40V75C25 80 29 84 34 84H66C71 84 75 80 75 75V40" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+                                <path d="M50 40V65M50 65L40 55M50 65L60 55" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="nft-category-name">Sport</div>
+                    </div>
+
+                    <div class="nft-category-card">
+                        <div class="nft-category-img-box" style="background-image: url('h8.png');">
+                            <svg class="nft-category-icon" viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="50" r="35" stroke="#ffffff" stroke-width="4"/>
+                                <path d="M15 50H85" stroke="#ffffff" stroke-width="4"/>
+                                <path d="M50 15C63 27 63 73 50 85C37 73 37 27 50 15Z" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="nft-category-name">Virtual Worlds</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="nft-discover-wrapper">
+        <div class="nft-discover-container">
+            
+            <div class="nft-discover-header">
+                <div class="nft-discover-title-box">
+                    <h2>Discover More NFTs</h2>
+                    <p>Explore New Trending NFTs</p>
+                </div>
+                <button class="nft-btn-see-all">
+                    <svg class="nft-see-all-icon" viewBox="0 0 24 24">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" stroke="currentColor"/>
+                        <circle cx="12" cy="12" r="3" stroke="currentColor"/>
+                    </svg>
+                    See All
+                </button>
+            </div>
+
+            <div class="nft-discover-grid">
+                
+                <div class="nft-discover-card">
+                    <img src="im1.png" alt="Distant Galaxy" class="nft-discover-img">
+                    <div class="nft-discover-info">
+                        <div class="nft-discover-details">
+                            <h3>Distant Galaxy</h3>
+                            <div class="nft-discover-author">
+                                <img src="hello1.png" alt="BoonDancer" class="nft-discover-avatar">
+                                <span class="nft-discover-username">BoonDancer</span>
+                            </div>
+                        </div>
+                        <div class="nft-discover-price-row">
+                            <div class="nft-price-col">
+                                <span class="nft-price-label">Price</span>
+                                <span class="nft-price-val">1.53 ETH</span>
+                            </div>
+                            <div class="nft-price-col right">
+                                <span class="nft-price-label">Highest Bid</span>
+                                <span class="nft-price-val">0.33 wETH</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nft-discover-card">
+                    <img src="im2.png" alt="Life On Edena" class="nft-discover-img">
+                    <div class="nft-discover-info">
+                        <div class="nft-discover-details">
+                            <h3>Life On Edena</h3>
+                            <div class="nft-discover-author">
+                                <img src="hello2.png" alt="NebulaKid" class="nft-discover-avatar">
+                                <span class="nft-discover-username">NebulaKid</span>
+                            </div>
+                        </div>
+                        <div class="nft-discover-price-row">
+                            <div class="nft-price-col">
+                                <span class="nft-price-label">Price</span>
+                                <span class="nft-price-val">1.03 ETH</span>
+                            </div>
+                            <div class="nft-price-col right">
+                                <span class="nft-price-label">Highest Bid</span>
+                                <span class="nft-price-val">0.33 wETH</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nft-discover-card">
+                    <img src="im3.png" alt="AstroFiction" class="nft-discover-img">
+                    <div class="nft-discover-info">
+                        <div class="nft-discover-details">
+                            <h3>AstroFiction</h3>
+                            <div class="nft-discover-author">
+                                <img src="hello3.png" alt="Spaccone" class="nft-discover-avatar">
+                                <span class="nft-discover-username">Spaccone</span>
+                            </div>
+                        </div>
+                        <div class="nft-discover-price-row">
+                            <div class="nft-price-col">
+                                <span class="nft-price-label">Price</span>
+                                <span class="nft-price-val">1.63 ETH</span>
+                            </div>
+                            <div class="nft-price-col right">
+                                <span class="nft-price-label">Highest Bid</span>
+                                <span class="nft-price-val">0.33 wETH</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <section class="nft-auction-container">
+        <div class="nft-hero-card">
+            <div class="nft-bg-wrapper">
+                <img src="mashroomgeo.png" alt="Magic Mushrooms" class="nft-hero-card-img">
+            </div>
+
+            <div class="nft-overlay-content">
+                <div class="nft-left-col">
+                    <div class="artist-badge">
+                        <img src="smallmen.png" alt="Shroomie" class="artist-avatar">
+                        <span class="artist-name">Shroomie</span>
+                    </div>
+                    
+                    <h1 class="nft-title">Magic Mushrooms</h1>
+                    
+                    <a href="#" class="btn-see-nft">
+                        <svg class="icon-eye" viewBox="0 0 24 24" width="20" height="20">
+                            <path fill="currentColor" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                        </svg>
+                        See NFT
+                    </a>
+                </div>
+
+                <div class="nft-right-col">
+                    <div class="countdown-card">
+                        <p class="countdown-label">Auction ends in:</p>
+                        <div class="timer-display">
+                            <div class="timer-block">
+                                <span class="timer-num" id="hours-box">59</span>
+                                <span class="timer-unit">Hours</span>
+                            </div>
+                            <span class="timer-colon">:</span>
+                            <div class="timer-block">
+                                <span class="timer-num" id="mins-box">59</span>
+                                <span class="timer-unit">Minutes</span>
+                            </div>
+                            <span class="timer-colon">:</span>
+                            <div class="timer-block">
+                                <span class="timer-num" id="secs-box">59</span>
+                                <span class="timer-unit">Seconds</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="nft-section-container">
+
+        <section class="how-it-works-section">
+            <div class="nft-header-section" style="margin-bottom: 40px;">
+                <div class="nft-header-title-box">
+                    <h2>How It Works</h2>
+                    <p style="font-size: 18px; color: #858584;">Find Out How To Get Started</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <div class="info-card">
+                    <div class="card-image-wrapper">
+                        <img src="Icon.png" alt="Setup Your Wallet" class="card-icon">
+                    </div>
+                    <h3 class="card-title">Setup Your Wallet</h3>
+                    <p class="card-text">
+                        Set up your wallet of choice. Connect it to the Animarket by clicking the wallet icon in the top right corner.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-image-wrapper">
+                        <img src="icon2.png" alt="Create Collection" class="card-icon">
+                    </div>
+                    <h3 class="card-title">Create Collection</h3>
+                    <p class="card-text">
+                        Upload your work and setup your collection. Add a description, social links and floor price.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-image-wrapper">
+                        <img src="icon3.png" alt="Start Earning" class="card-icon">
+                    </div>
+                    <h3 class="card-title">Start Earning</h3>
+                    <p class="card-text">
+                        Choose between auctions and fixed-price listings. Start earning by selling your NFTs or trading others.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="digest-banner-section">
+            <div class="digest-banner-card">
+                <div class="banner-image-container">
+                    <img src="Photo.png" alt="Astronaut reading newspaper" class="banner-image">
+                </div>
+                <div class="banner-content">
+                    <h2 class="banner-title">Join Our Weekly<br>Digest</h2>
+                    <p class="banner-subtitle">Get Exclusive Promotions & Updates Straight To Your Inbox.</p>
+                    <form class="subscribe-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Enter your email here" class="subscribe-input" required>
+                        <button type="submit" class="subscribe-button">
+                            <svg class="mail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="nft-footer">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        </svg>
+                        <span class="logo-text">NFT Marketplace</span>
+                    </div>
+                    <p class="footer-desc">NFT marketplace UI created with Anima for Figma.</p>
+                    <p class="community-title">Join our community</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-link" aria-label="Discord">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.873-.894.077.077 0 0 1-.008-.128c.126-.093.252-.19.372-.287a.075.075 0 0 1 .077-.011c3.92 1.793 8.18 1.793 12.061 0a.073.073 0 0 1 .078.009c.12.099.246.195.373.289a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.156 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.156 2.418z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.871.508 9.388.508 9.388.508s7.517 0 9.388-.508a3.002 3.002 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-col-title">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Marketplace</a></li>
+                        <li><a href="#">Rankings</a></li>
+                        <li><a href="#">Connect a wallet</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-col-title">Join Our Weekly Digest</h4>
+                    <p class="footer-desc">Get exclusive promotions & updates straight to your inbox.</p>
+                    <form class="subscribe-form footer-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Enter your email here" class="subscribe-input" required>
+                        <button type="submit" class="subscribe-button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© NFT Market. Use this template freely.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        // Header Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
+
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Countdown Timer Logic
+        (function() {
+            let totalSeconds = (59 * 3600) + (59 * 60) + 59;
+
+            const hoursDisplay = document.getElementById('hours-box');
+            const minsDisplay = document.getElementById('mins-box');
+            const secsDisplay = document.getElementById('secs-box');
+
+            const countdownInterval = setInterval(() => {
+                if (totalSeconds <= 0) {
+                    clearInterval(countdownInterval);
+                    return;
+                }
+
+                totalSeconds--;
+
+                let h = Math.floor(totalSeconds / 3600);
+                let m = Math.floor((totalSeconds % 3600) / 60);
+                let s = totalSeconds % 60;
+
+                hoursDisplay.textContent = h < 10 ? '0' + h : h;
+                minsDisplay.textContent = m < 10 ? '0' + m : m;
+                secsDisplay.textContent = s < 10 ? '0' + s : s;
+            }, 1000);
+        })();
+    </script>
+</body>
+
+</html>
+
+

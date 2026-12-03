@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Shaheer — Full Stack Web Developer</title>
+  <meta name="description" content="Muhammad Shaheer is a Full Stack Web Developer from Pakistan building modern, responsive, scalable and secure websites and web applications with React, Next.js, Node.js and modern databases." />
+  <meta name="keywords" content="Muhammad Shaheer, Full Stack Web Developer, Web Developer Pakistan, React Developer, Next.js Developer, Backend Developer, Frontend Developer, Custom Web Application Developer" />
+  <meta name="author" content="Muhammad Shaheer" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0C0D0B" />
+  <link rel="canonical" href="https://shaheer.dev/" />
+
+  <script>
+    (function () {
+      try {
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+        if (nav && nav.type === "reload" && location.hash) {
+          history.replaceState(null, "", location.pathname + location.search);
+        }
+      } catch (err) {}
+    })();
+  </script>
+
+  <!-- Open Graph / LinkedIn -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Muhammad Shaheer" />
+  <meta property="og:title" content="Muhammad Shaheer — Full Stack Web Developer" />
+  <meta property="og:description" content="Building modern, responsive, scalable and secure digital experiences — from elegant interfaces to powerful backend systems." />
+  <meta property="og:url" content="https://shaheer.dev/" />
+  <meta property="og:image" content="https://shaheer.dev/assets/img/hero-v3.jpg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muhammad Shaheer — Full Stack Web Developer" />
+  <meta name="twitter:description" content="Building modern, responsive, scalable and secure digital experiences — from elegant interfaces to powerful backend systems." />
+  <meta name="twitter:image" content="https://shaheer.dev/assets/img/hero-v3.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/img/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+  <link rel="stylesheet" href="assets/css/forms.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Shaheer",
+    "jobTitle": "Full Stack Web Developer",
+    "description": "Full Stack Web Developer building modern, responsive, scalable and secure web experiences.",
+    "url": "https://shaheer.dev/",
+    "address": { "@type": "PostalAddress", "addressCountry": "PK" },
+    "knowsAbout": ["Full Stack Development", "React", "Next.js", "Node.js", "REST APIs", "MongoDB", "PostgreSQL", "MySQL", "Web Security"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Loading screen -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-mark" aria-hidden="true">
+        <span class="loader-cross c1"></span>
+        <span class="loader-cross c2"></span>
+        <div class="loader-monogram" id="loader-monogram">MS</div>
+      </div>
+      <div class="loader-meta">
+        <span class="loader-label" id="loader-label">Calibrating environment</span>
+        <span class="loader-count">V3 — 2026</span>
+      </div>
+      <div class="loader-bar"><span></span></div>
+      <div class="loader-foot"><span>ATLAS ENGINE</span><span>WEBGL · SYSTEMS · CRAFT</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <nav class="chapter-rail" id="chapter-rail" aria-label="Section progress">
+    <a href="#home" data-chapter="home" aria-label="Intro"><span>Intro</span></a>
+    <a href="#about" data-chapter="about" aria-label="Profile"><span>Profile</span></a>
+    <a href="#skills" data-chapter="skills" aria-label="Skills"><span>Skills</span></a>
+    <a href="#services" data-chapter="services" aria-label="Services"><span>Services</span></a>
+    <a href="#projects" data-chapter="projects" aria-label="Projects"><span>Projects</span></a>
+    <a href="#process" data-chapter="process" aria-label="Process"><span>Process</span></a>
+    <a href="#architecture" data-chapter="architecture" aria-label="Systems"><span>Systems</span></a>
+    <a href="#brief" data-chapter="brief" aria-label="Brief"><span>Brief</span></a>
+  </nav>
+
+  <!-- ========================= NAVIGATION ========================= -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Muhammad Shaheer — home">
+        <span class="brand-mark" data-monogram>MS</span>
+        <span class="brand-text">
+          <span class="brand-name" data-name>Muhammad Shaheer</span>
+          <span class="brand-role">Full Stack Web Developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#process">Process</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg class="icon-sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+          <svg class="icon-moon" aria-hidden="true" style="display:none"><use href="#icon-moon"></use></svg>
+        </button>
+        <a href="#brief" class="nav-cta"><span>Start a Project</span><i aria-hidden="true"></i></a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a class="mobile-link" href="#home"><small>01</small> Home</a>
+      <a class="mobile-link" href="#about"><small>02</small> About</a>
+      <a class="mobile-link" href="#skills"><small>03</small> Skills</a>
+      <a class="mobile-link" href="#services"><small>04</small> Services</a>
+      <a class="mobile-link" href="#projects"><small>05</small> Projects</a>
+      <a class="mobile-link" href="#process"><small>06</small> Process</a>
+      <a class="mobile-link" href="#certificates" id="mobile-cert-link" hidden><small>07</small> Certificates</a>
+      <a class="mobile-link" href="#brief"><small>08</small> Start a Project</a>
+      <a class="mobile-link" href="#contact"><small>09</small> Contact</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <span>Pakistan · Available worldwide</span>
+      <div class="mobile-socials" id="mobile-socials"></div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ========================= HERO ========================= -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-atmos" aria-hidden="true"></div>
+      <div class="hero-rail hero-rail-left" aria-hidden="true">FULL STACK ENGINEER — 2026</div>
+      <div class="hero-rail hero-rail-right" aria-hidden="true">LAT 30.37 — LON 69.34 — PK</div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-kicker" data-reveal>
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span class="hero-eyebrow">Full Stack Web Developer — Pakistan</span>
+          </div>
+
+          <h1 class="hero-title" data-reveal style="--delay:.06s">
+            <span class="hero-name"><span data-first-name>Muhammad</span> <span class="hero-last" data-last-name>Shaheer</span></span>
+            <span class="hero-headline" id="hero-headline">Turning Ideas Into <span class="accent">Powerful Digital Experiences.</span></span>
+          </h1>
+
+          <p class="hero-sub" data-reveal style="--delay:.14s">
+            From beautiful user interfaces to powerful backend architectures, I develop complete digital solutions that transform ideas into reality.
+          </p>
+
+          <div class="hero-roles" id="hero-roles" data-reveal style="--delay:.2s"></div>
+
+          <div class="hero-actions" data-reveal style="--delay:.26s">
+            <a href="#projects" class="btn btn-copper">
+              <span>Explore the work</span>
+              <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+            <a href="#contact" class="btn btn-line">
+              <span>Start a conversation</span>
+              <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+            </a>
+          </div>
+
+          <div class="hero-status" data-reveal style="--delay:.32s">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-availability>Open to international freelance projects, remote opportunities, collaborations and professional development opportunities.</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal="scale" style="--delay:.16s" aria-hidden="true">
+          <div class="viewport" id="hero-frame">
+            <img class="hero-fallback" src="assets/img/hero-v3.jpg" alt="" />
+            <span class="vp-corner tl"></span><span class="vp-corner tr"></span>
+            <span class="vp-corner bl"></span><span class="vp-corner br"></span>
+            <div class="vp-tag vp-tag-top"><i></i> REALTIME RENDER</div>
+            <div class="vp-tag vp-tag-bottom"><span>MS-ATLAS</span><span>3D / 60FPS</span></div>
+            <div class="vp-scan" aria-hidden="true"></div>
+          </div>
+          <div class="hero-float f1"><i></i> React</div>
+          <div class="hero-float f2"><i></i> Node.js</div>
+          <div class="hero-float f3"><i></i> SQLite</div>
+        </div>
+      </div>
+
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Frontend Engineering</span><b>◇</b><span>Backend Architecture</span><b>◇</b><span>Database Design</span><b>◇</b><span>Application Security</span><b>◇</b><span>APIs &amp; Integrations</span><b>◇</b><span>Deployment</span><b>◇</b>
+          <span>Frontend Engineering</span><b>◇</b><span>Backend Architecture</span><b>◇</b><span>Database Design</span><b>◇</b><span>Application Security</span><b>◇</b><span>APIs &amp; Integrations</span><b>◇</b><span>Deployment</span><b>◇</b>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= PRINCIPLES ========================= -->
+    <section class="principles" id="mindset" aria-label="Engineering principles">
+      <div class="container">
+        <div class="principles-head" data-reveal>
+          <div class="section-index"><span class="num">00</span><span class="line"></span><span class="label">Operating Principles</span></div>
+          <h2 class="section-title">Engineering is a <em>discipline</em>, not a decoration.</h2>
+        </div>
+        <div class="principles-grid">
+          <article class="principle" data-reveal style="--delay:.02s">
+            <span class="principle-num">01</span>
+            <h3>Clarity before code</h3>
+            <p>Every build starts with the problem, the audience and the constraints — so the technology serves a decision, not the other way around.</p>
+          </article>
+          <article class="principle" data-reveal style="--delay:.08s">
+            <span class="principle-num">02</span>
+            <h3>Systems over screens</h3>
+            <p>Interfaces, APIs, data and access control are designed as one connected system that stays coherent as it grows.</p>
+          </article>
+          <article class="principle" data-reveal style="--delay:.14s">
+            <span class="principle-num">03</span>
+            <h3>Security by default</h3>
+            <p>Hashing, sessions, CSRF, validation and rate limiting belong in the foundation — not in a patch after launch.</p>
+          </article>
+          <article class="principle" data-reveal style="--delay:.2s">
+            <span class="principle-num">04</span>
+            <h3>Craft that ships</h3>
+            <p>Motion, typography and 3D are measured against performance, accessibility and real usability on ordinary devices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= ABOUT ========================= -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-side" data-reveal="left">
+            <div class="about-portrait">
+              <div class="portrait-monogram">
+                <span class="big" data-monogram>MS</span>
+                <span class="small">Full Stack Developer</span>
+              </div>
+              <div class="portrait-grid" aria-hidden="true"></div>
+              <div class="portrait-tag">
+                <div>
+                  <strong data-name>Muhammad Shaheer</strong>
+                  <span>Full Stack Web Developer</span>
+                </div>
+                <span class="portrait-year" aria-hidden="true">V3</span>
+              </div>
+            </div>
+            <div class="about-facts">
+              <div class="about-fact">
+                <span class="k">Based in</span>
+                <span class="v" data-location>Pakistan</span>
+              </div>
+              <div class="about-fact">
+                <span class="k">Focus</span>
+                <span class="v">Full Stack Development</span>
+              </div>
+              <div class="about-fact">
+                <span class="k">Availability</span>
+                <span class="v">Freelance &amp; Remote</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-body" data-reveal="right">
+            <div class="section-index"><span class="num">01</span><span class="line"></span><span class="label">Field Notes</span></div>
+            <h2 class="section-title">A developer who thinks in <em>complete systems.</em></h2>
+            <p class="lead">
+              I'm <strong data-name>Muhammad Shaheer</strong>, a Full Stack Web Developer based in Pakistan, building for clients and teams worldwide.
+            </p>
+            <p>
+              My work spans the entire development lifecycle — from concept and planning, through frontend architecture and interface design, into backend architecture, APIs, databases and authentication. I care about how every layer connects, because a beautiful interface on a fragile foundation is never a finished product.
+            </p>
+            <p id="about-description">
+              I build modern, responsive, scalable and secure digital experiences, combining elegant frontend interfaces with powerful backend systems.
+            </p>
+
+            <div class="about-lifecycle" aria-label="Development lifecycle capabilities">
+              <span class="lifecycle-label">Lifecycle</span>
+              <ul class="lifecycle">
+                <li>Concept &amp; Planning</li>
+                <li>Frontend Architecture</li>
+                <li>UI Development</li>
+                <li>Backend Architecture</li>
+                <li>API Development</li>
+                <li>Database Integration</li>
+                <li>Authentication</li>
+                <li>Access Control</li>
+                <li>Admin Dashboards</li>
+                <li>Application Security</li>
+                <li>Testing</li>
+                <li>Deployment</li>
+                <li>Maintenance</li>
+              </ul>
+            </div>
+
+            <div class="about-cv" id="about-cv" hidden>
+              <a class="btn btn-line btn-sm" id="cv-view" href="#" target="_blank" rel="noopener">View CV</a>
+              <a class="btn btn-copper btn-sm" id="cv-download" href="#" download>Download CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= SKILLS ========================= -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-index"><span class="num">02</span><span class="line"></span><span class="label">Technology Universe</span></div>
+          <h2 class="section-title">A modern stack, used <em>with intent.</em></h2>
+          <p class="section-lede">
+            A live map of the tools behind the work — frontend, backend, data, security, deployment and design.
+            Orbit a category, open a node, or search the stack.
+          </p>
+        </div>
+
+        <div class="skill-explorer" data-reveal>
+          <div class="skill-stage" id="skill-stage" aria-label="Technology category constellation">
+            <div class="stage-3d" id="skills-3d" aria-hidden="true"></div>
+            <div class="stage-veil" aria-hidden="true"></div>
+            <div class="stage-ring sr1" aria-hidden="true"></div>
+            <div class="stage-ring sr2" aria-hidden="true"></div>
+            <div class="stage-ring sr3" aria-hidden="true"></div>
+            <svg class="skill-links" id="skill-links" aria-hidden="true"></svg>
+            <div class="stage-core">
+              <span class="mono" data-monogram>MS</span>
+              <span class="cap" id="skill-core-label">Core Stack</span>
+            </div>
+            <div class="stage-categories" id="stage-categories"></div>
+            <div class="stage-skills" id="stage-skills" aria-hidden="true"></div>
+            <div class="stage-3d-label" id="stage-3d-label" hidden></div>
+            <div class="stage-badge"><i></i> <span id="stage-badge-text">10 categories · 98 published skills</span></div>
+          </div>
+
+          <div class="skill-console">
+            <div class="console-head">
+              <span class="console-title">// stack.index</span>
+              <div class="console-search">
+                <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                <input type="search" id="skill-search" placeholder="Search skills — React, security, SQL…" autocomplete="off" aria-label="Search all skills" />
+                <button type="button" id="skill-search-clear" aria-label="Clear skill search" hidden>&times;</button>
+              </div>
+            </div>
+            <div class="console-tabs" id="skill-tabs" role="tablist" aria-label="Skill categories"></div>
+            <div class="skill-panel-head">
+              <h3 id="skill-panel-title">Frontend</h3>
+              <p id="skill-panel-count">20 technologies</p>
+            </div>
+            <div class="skill-grid" id="skill-chips" role="tabpanel" aria-live="polite"></div>
+            <div class="skill-detail" id="skill-detail" hidden>
+              <div class="skill-detail-top">
+                <span class="skill-detail-icon" id="skill-detail-icon"></span>
+                <div>
+                  <h4 id="skill-detail-name"></h4>
+                  <span id="skill-detail-cat" class="skill-detail-cat"></span>
+                </div>
+                <button type="button" class="skill-detail-close" id="skill-detail-close" aria-label="Close skill details">&times;</button>
+              </div>
+              <p id="skill-detail-desc"></p>
+              <div class="skill-detail-meta" id="skill-detail-meta"></div>
+            </div>
+            <p class="skills-note">
+              Only skills genuinely used are published — no percentages or invented proficiency levels.
+              <span id="skills-learning-count"></span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= SERVICES ========================= -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head split-head" data-reveal>
+          <div>
+            <div class="section-index"><span class="num">03</span><span class="line"></span><span class="label">Capabilities</span></div>
+            <h2 class="section-title">Engineering <em>digital solutions.</em></h2>
+          </div>
+          <p class="section-lede">
+            From a single-page business site to a complete full stack platform — built with the same standard of craft.
+          </p>
+        </div>
+
+        <div class="services-mount" id="services-grid"></div>
+
+        <div class="services-foot" data-reveal>
+          <p>Not sure which service fits your idea? Build a short brief and I'll map the right approach.</p>
+          <a href="#brief" class="btn btn-line btn-sm">
+            Start Your Project
+            <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= PROJECTS ========================= -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-head split-head" data-reveal>
+          <div>
+            <div class="section-index"><span class="num">04</span><span class="line"></span><span class="label">Selected Work</span></div>
+            <h2 class="section-title">Projects that <em>speak for themselves.</em></h2>
+          </div>
+          <p class="section-lede">
+            A curated gallery of real builds — every case study published here is genuine work, with real outcomes and real code.
+          </p>
+        </div>
+
+        <div class="project-toolbar" id="project-toolbar" data-reveal>
+          <div class="project-search">
+            <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+            <input type="search" id="project-search" placeholder="Search projects, stack or features…" autocomplete="off" aria-label="Search projects" />
+          </div>
+          <div class="filters" id="project-filters" role="tablist" aria-label="Filter projects"></div>
+          <label class="project-sort">
+            <span>Sort</span>
+            <select id="project-sort" aria-label="Sort projects">
+              <option value="featured">Featured first</option>
+              <option value="newest">Newest</option>
+              <option value="oldest">Oldest</option>
+              <option value="az">Title A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+        <div id="projects-empty" class="projects-empty" hidden>
+          <div class="mark" aria-hidden="true"><svg><use href="#icon-sparkles"></use></svg></div>
+          <h3>Case studies are on the way</h3>
+          <p>Real projects are being prepared for publication. Every case study on this site will be genuine — in the meantime, feel free to ask for a walkthrough of recent work.</p>
+          <a href="#brief" class="btn btn-line btn-sm">Request a Walkthrough <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= PROCESS ========================= -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="process-layout">
+          <div class="process-intro" data-reveal="left">
+            <div class="section-index"><span class="num">05</span><span class="line"></span><span class="label">Method</span></div>
+            <h2 class="section-title">From first conversation <em>to production.</em></h2>
+            <p class="section-lede">
+              A deliberate ten-step workflow. No skipped foundations, no surprises at launch — just a clear path from idea to a maintained product.
+            </p>
+            <div class="process-quote">
+              <p>"Clarity first. Then code."</p>
+              <span>The working principle</span>
+            </div>
+            <div class="process-3d" id="process-3d" aria-hidden="true"></div>
+          </div>
+
+          <div class="timeline" id="timeline">
+            <div class="timeline-progress" id="timeline-progress" aria-hidden="true"></div>
+            <!-- steps injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= ARCHITECTURE ========================= -->
+    <section class="section architecture-section" id="architecture">
+      <div class="container">
+        <div class="section-head split-head" data-reveal>
+          <div>
+            <div class="section-index"><span class="num">06</span><span class="line"></span><span class="label">Systems View</span></div>
+            <h2 class="section-title">How the layers <em>connect.</em></h2>
+          </div>
+          <p class="section-lede">
+            Every product I ship is a connected system. This is the architecture pattern behind this very portfolio — the same pattern used for client platforms.
+          </p>
+        </div>
+
+        <div class="architecture-grid" data-reveal>
+          <div class="arch-stage">
+            <div class="arch-3d" id="arch-3d" aria-hidden="true"></div>
+            <div class="arch-caption"><span>Exploded system — client · API · data</span><span>MS / ARCH-01</span></div>
+          </div>
+          <div class="arch-list" role="list">
+            <article class="arch-layer" data-layer="0" role="listitem">
+              <span class="arch-num">01</span>
+              <div>
+                <h3>Client Surface</h3>
+                <p>Semantic HTML, responsive CSS, progressive JavaScript and a deliberately small 3D budget. Accessible by keyboard, readable without WebGL.</p>
+                <div class="arch-tags"><span>HTML / CSS</span><span>JavaScript</span><span>Three.js</span><span>SEO</span></div>
+              </div>
+            </article>
+            <article class="arch-layer" data-layer="1" role="listitem">
+              <span class="arch-num">02</span>
+              <div>
+                <h3>Application Core</h3>
+                <p>A zero-dependency Node.js server with REST endpoints, strict validation, origin checks and a private admin API. No framework required to stay fast and auditable.</p>
+                <div class="arch-tags"><span>Node.js</span><span>REST</span><span>Sessions</span><span>CSRF</span></div>
+              </div>
+            </article>
+            <article class="arch-layer" data-layer="2" role="listitem">
+              <span class="arch-num">03</span>
+              <div>
+                <h3>Persistence &amp; Security</h3>
+                <p>SQLite in WAL mode, scrypt password hashing, server-side sessions, rate limiting, validated uploads and an append-only audit trail.</p>
+                <div class="arch-tags"><span>SQLite</span><span>scrypt</span><span>Rate limits</span><span>Audit log</span></div>
+              </div>
+            </article>
+            <article class="arch-layer" data-layer="3" role="listitem">
+              <span class="arch-num">04</span>
+              <div>
+                <h3>Delivery</h3>
+                <p>HTTPS behind a reverse proxy, content security policy, secure cookies in production, backup-friendly data and uploads directories.</p>
+                <div class="arch-tags"><span>HTTPS</span><span>CSP</span><span>Backups</span><span>Monitoring</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= STRENGTHS ========================= -->
+    <section class="section strengths-section" id="why">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-index"><span class="num">07</span><span class="line"></span><span class="label">Why Me</span></div>
+          <h2 class="section-title">Why work with <em>Muhammad Shaheer.</em></h2>
+          <p class="section-lede">
+            Capabilities earned through building — presented honestly, without inflated claims.
+          </p>
+        </div>
+        <div class="strengths-grid" id="strengths-grid"></div>
+      </div>
+    </section>
+
+    <!-- ========================= CREDENTIALS (auto-hidden) ========================= -->
+    <section class="section credentials-section" id="credentials" hidden>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-index"><span class="num">08</span><span class="line"></span><span class="label">Credentials</span></div>
+          <h2 class="section-title">Experience &amp; <em>qualifications.</em></h2>
+        </div>
+        <div id="credentials-body"></div>
+      </div>
+    </section>
+
+    <!-- ========================= CERTIFICATES (auto-hidden) ========================= -->
+    <section class="section certificates-section" id="certificates" hidden>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-index"><span class="num">09</span><span class="line"></span><span class="label">Certificates</span></div>
+          <h2 class="section-title">Verified <em>credentials.</em></h2>
+          <p class="section-lede">
+            Only certificates that have been uploaded and verified are shown here. Open any card to view the details and verification link.
+          </p>
+        </div>
+        <div class="cert-grid" id="certificates-grid"></div>
+      </div>
+    </section>
+
+    <!-- ========================= PROJECT BRIEF ========================= -->
+    <section class="section brief-section" id="brief">
+      <div class="container">
+        <div class="brief-shell" data-reveal>
+          <aside class="brief-aside">
+            <div class="section-index"><span class="num">10</span><span class="line"></span><span class="label">Project Brief</span></div>
+            <h2 class="section-title" id="brief-title">Start Your Project With Muhammad Shaheer</h2>
+            <p class="brief-intro" id="brief-intro">
+              A short, structured brief helps me understand exactly what you need. Answer what you know — you can refine the details together later.
+            </p>
+
+            <ol class="brief-steps" id="brief-steps">
+              <li class="is-active" data-step-label="0"><span>01</span> About you</li>
+              <li data-step-label="1"><span>02</span> The project</li>
+              <li data-step-label="2"><span>03</span> Requirements</li>
+              <li data-step-label="3"><span>04</span> Budget &amp; design</li>
+              <li data-step-label="4"><span>05</span> Review</li>
+            </ol>
+
+            <div class="brief-aside-foot">
+              <p>Prefer a direct conversation?</p>
+              <a href="#contact" class="btn btn-line btn-sm">Use the contact form <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+              <span class="brief-private"><svg aria-hidden="true"><use href="#icon-shield"></use></svg> Your brief is private and only visible to Shaheer.</span>
+            </div>
+          </aside>
+
+          <div class="brief-main">
+            <div class="brief-progress" aria-hidden="true">
+              <div class="brief-progress-bar" id="brief-progress-bar"></div>
+            </div>
+
+            <form id="brief-form" novalidate>
+              <!-- Step 1: About you -->
+              <fieldset class="brief-step is-active" data-step="0">
+                <legend><span>01</span> About you</legend>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="bf-name">Full Name <span class="req">*</span></label>
+                    <input type="text" id="bf-name" name="fullName" autocomplete="name" placeholder="Your full name" required minlength="2" maxlength="80" />
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-email">Email Address <span class="req">*</span></label>
+                    <input type="email" id="bf-email" name="email" autocomplete="email" placeholder="you@company.com" required maxlength="120" />
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-company">Company <span class="opt">(optional)</span></label>
+                    <input type="text" id="bf-company" name="company" autocomplete="organization" placeholder="Company or brand" maxlength="100" />
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-country">Country <span class="req">*</span></label>
+                    <input type="text" id="bf-country" name="country" autocomplete="country-name" placeholder="Where are you based?" required maxlength="60" />
+                    <span class="field-error"></span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Step 2: The project -->
+              <fieldset class="brief-step" data-step="1" hidden>
+                <legend><span>02</span> The project</legend>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="bf-project-type">Project Type <span class="req">*</span></label>
+                    <select id="bf-project-type" name="projectType" required>
+                      <option value="">Select a project type</option>
+                    </select>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-category">Website / Application Category <span class="req">*</span></label>
+                    <select id="bf-category" name="category" required>
+                      <option value="">Select a category</option>
+                    </select>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field full">
+                    <label for="bf-description">Project Description <span class="req">*</span></label>
+                    <textarea id="bf-description" name="description" placeholder="What are you building, who is it for, and what problem does it solve?" required minlength="40" maxlength="4000"></textarea>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field full">
+                    <label for="bf-reference">Reference Website <span class="opt">(optional)</span></label>
+                    <input type="url" id="bf-reference" name="referenceUrl" placeholder="https://example.com — a site you like" maxlength="300" />
+                    <span class="field-error"></span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Step 3: Requirements -->
+              <fieldset class="brief-step" data-step="2" hidden>
+                <legend><span>03</span> Requirements</legend>
+                <div class="field">
+                  <label>Required Features <span class="opt">(select all that apply)</span></label>
+                  <div class="brief-features" id="bf-features"></div>
+                </div>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="bf-frontend">Frontend Requirements</label>
+                    <textarea id="bf-frontend" name="frontend" placeholder="Pages, components, interactions or design references…" maxlength="1500"></textarea>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-backend">Backend Requirements</label>
+                    <textarea id="bf-backend" name="backend" placeholder="Business logic, integrations or server-side needs…" maxlength="1500"></textarea>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-auth">Authentication</label>
+                    <select id="bf-auth" name="auth">
+                      <option value="Not sure yet">Not sure yet</option>
+                      <option value="No authentication needed">No authentication needed</option>
+                      <option value="Basic user accounts">Basic user accounts</option>
+                      <option value="Roles and permissions">Roles and permissions</option>
+                      <option value="Multi-factor authentication">Multi-factor authentication</option>
+                    </select>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-database">Database Requirements</label>
+                    <textarea id="bf-database" name="database" placeholder="What data needs to be stored or reported on?" maxlength="1500"></textarea>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-admin">Admin Dashboard</label>
+                    <select id="bf-admin" name="admin">
+                      <option value="Not sure yet">Not sure yet</option>
+                      <option value="No admin area needed">No admin area needed</option>
+                      <option value="Basic admin panel">Basic admin panel</option>
+                      <option value="Advanced admin dashboard">Advanced admin dashboard</option>
+                    </select>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-payment">Payments</label>
+                    <select id="bf-payment" name="payment">
+                      <option value="Not sure yet">Not sure yet</option>
+                      <option value="No payments needed">No payments needed</option>
+                      <option value="One-time payments">One-time payments</option>
+                      <option value="Subscriptions">Subscriptions</option>
+                      <option value="Multiple payment methods">Multiple payment methods</option>
+                    </select>
+                    <span class="field-error"></span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Step 4: Budget & design -->
+              <fieldset class="brief-step" data-step="3" hidden>
+                <legend><span>04</span> Budget &amp; design</legend>
+                <div class="form-grid">
+                  <div class="field full">
+                    <label for="bf-design">Design Preferences</label>
+                    <textarea id="bf-design" name="design" placeholder="Style direction, colours, brands you admire, accessibility needs…" maxlength="1500"></textarea>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-budget">Estimated Budget <span class="req">*</span></label>
+                    <select id="bf-budget" name="budget" required>
+                      <option value="">Select a range</option>
+                    </select>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bf-timeline">Expected Timeline <span class="req">*</span></label>
+                    <select id="bf-timeline" name="timeline" required>
+                      <option value="">Select a timeline</option>
+                    </select>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field full">
+                    <label for="bf-extra">Additional Information</label>
+                    <textarea id="bf-extra" name="extra" placeholder="Anything else that would help me understand the project…" maxlength="2000"></textarea>
+                    <span class="field-error"></span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Step 5: Review -->
+              <fieldset class="brief-step" data-step="4" hidden>
+                <legend><span>05</span> Review your brief</legend>
+                <div class="brief-summary" id="brief-summary"></div>
+                <label class="brief-consent">
+                  <input type="checkbox" id="bf-consent" name="consent" required />
+                  <span>I understand that this brief will be stored securely so Muhammad Shaheer can review and respond to this enquiry. <span class="req">*</span></span>
+                </label>
+                <span class="field-error" id="bf-consent-error"></span>
+                <p class="brief-submit-note">Submit only when you are ready — nothing is sent until you press the button below.</p>
+              </fieldset>
+
+              <div class="hp-field" aria-hidden="true">
+                <label for="bf-website">Leave this field empty</label>
+                <input type="text" id="bf-website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+              <input type="hidden" id="bf-started" value="" />
+
+              <div class="brief-nav">
+                <button type="button" class="btn btn-line" id="brief-back" hidden>
+                  <svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#icon-arrow-right"></use></svg>
+                  Back
+                </button>
+                <span class="brief-step-count" id="brief-step-count">Step 1 of 5</span>
+                <button type="button" class="btn btn-copper" id="brief-next">
+                  Continue
+                  <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                </button>
+                <button type="submit" class="btn btn-copper" id="brief-submit" hidden>
+                  Submit Project Brief
+                  <svg aria-hidden="true"><use href="#icon-send"></use></svg>
+                </button>
+              </div>
+              <p class="form-status" id="brief-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="brief-success" id="brief-success" hidden>
+              <div class="brief-success-mark" aria-hidden="true"><svg><use href="#icon-check"></use></svg></div>
+              <h3>Your brief has been received.</h3>
+              <p>Thank you — your project requirements are now with Muhammad Shaheer. You will receive a reply as soon as possible.</p>
+              <p class="brief-ref">Reference: <strong id="brief-ref">—</strong></p>
+              <div class="brief-success-actions">
+                <a href="#home" class="btn btn-copper btn-sm">Back to Portfolio</a>
+                <button type="button" class="btn btn-line btn-sm" id="brief-again">Submit another brief</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= CONTACT ========================= -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-shell" data-reveal>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="section-index"><span class="num">11</span><span class="line"></span><span class="label">Contact</span></div>
+              <h2 class="section-title">Have an idea? <em>Let's build something extraordinary.</em></h2>
+              <p data-contact-intro>Tell me about your project — goals, timeline and what success looks like. I reply to every serious enquiry.</p>
+              <div class="contact-list" id="contact-list"></div>
+            </div>
+
+            <div class="contact-form-wrap">
+              <div class="form-note" id="form-note">
+                <svg aria-hidden="true"><use href="#icon-info"></use></svg>
+                <span id="form-note-text">Checking contact configuration…</span>
+              </div>
+              <form id="contact-form" novalidate>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="cf-name">Full Name <span class="req">*</span></label>
+                    <input type="text" id="cf-name" name="name" autocomplete="name" placeholder="Your name" required minlength="2" maxlength="80" />
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="cf-email">Email Address <span class="req">*</span></label>
+                    <input type="email" id="cf-email" name="email" autocomplete="email" placeholder="you@company.com" required maxlength="120" />
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="cf-subject">Subject <span class="req">*</span></label>
+                    <input type="text" id="cf-subject" name="subject" placeholder="A short subject" required minlength="3" maxlength="120" />
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="cf-category">Project Category</label>
+                    <select id="cf-category" name="category">
+                      <option value="">Select a category</option>
+                    </select>
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="cf-budget">Estimated Budget <span class="opt">(optional)</span></label>
+                    <input type="text" id="cf-budget" name="budget" placeholder="e.g. $500 – $2,000" maxlength="60" />
+                    <span class="field-error"></span>
+                  </div>
+                  <div class="field full">
+                    <label for="cf-message">Project Description <span class="req">*</span></label>
+                    <textarea id="cf-message" name="message" placeholder="What are you building? Who is it for? Any deadlines?" required minlength="20" maxlength="4000"></textarea>
+                    <span class="field-error"></span>
+                  </div>
+                </div>
+
+                <div class="hp-field" aria-hidden="true">
+                  <label for="cf-website">Leave this field empty</label>
+                  <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <div class="form-foot">
+                  <button type="submit" class="btn btn-copper" id="contact-submit">
+                    Send Message
+                    <svg aria-hidden="true"><use href="#icon-send"></use></svg>
+                  </button>
+                  <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand" aria-label="Back to top">
+            <span class="brand-mark" data-monogram>MS</span>
+            <span class="brand-text">
+              <span class="brand-name" data-name>Muhammad Shaheer</span>
+              <span class="brand-role">Full Stack Web Developer</span>
+            </span>
+          </a>
+          <p data-footer-tagline>Turning ideas into powerful digital experiences — modern interfaces, robust backends, secure foundations.</p>
+          <div class="footer-socials" id="footer-socials"></div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Index</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates" id="footer-cert-link" hidden>Certificates</a></li>
+            <li><a href="#brief">Start a Project</a></li>
+            <li><a href="#process">Process</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul id="footer-connect"></ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> <span data-name>Muhammad Shaheer</span>. All rights reserved.</span>
+        <span data-footer-note>Crafted in Pakistan · Available for work worldwide</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+    <div class="footer-mark" aria-hidden="true">SHAHEER</div>
+  </footer>
+
+  <!-- Floating actions -->
+  <div class="float-actions">
+    <a class="fab fab-whatsapp" id="whatsapp-fab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" hidden>
+      <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+      <span class="fab-dot" aria-hidden="true"></span>
+    </a>
+    <button class="fab fab-top" id="back-to-top" type="button" aria-label="Back to top">
+      <svg aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+    </button>
+  </div>
+
+  <div class="toast-wrap" id="toast-wrap" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Project modal -->
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" type="button" aria-label="Close project">
+      <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+    </button>
+    <div class="modal-progress" id="modal-progress" aria-hidden="true"></div>
+    <div class="modal-scroll">
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <div class="modal-meta-line">
+          <span class="project-cat" id="modal-category"></span>
+        </div>
+        <h3 id="modal-title"></h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-cols">
+          <div class="modal-block">
+            <h4>Technology Stack</h4>
+            <div class="project-stack" id="modal-stack"></div>
+          </div>
+          <div class="modal-block">
+            <h4>Key Features</h4>
+            <ul class="modal-features" id="modal-features"></ul>
+          </div>
+        </div>
+        <div class="modal-case" id="modal-case" hidden>
+          <div class="modal-block">
+            <h4>The challenge</h4>
+            <p id="modal-challenge"></p>
+          </div>
+          <div class="modal-block">
+            <h4>The outcome</h4>
+            <p id="modal-outcome"></p>
+          </div>
+        </div>
+        <div class="modal-gallery" id="modal-gallery" hidden></div>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Certificate modal -->
+  <dialog class="project-modal cert-modal" id="cert-modal" aria-labelledby="cert-modal-title">
+    <button class="modal-close" id="cert-modal-close" type="button" aria-label="Close certificate">
+      <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+    </button>
+    <div class="modal-scroll">
+      <div class="modal-media" id="cert-modal-media">
+        <img id="cert-modal-image" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <span class="project-cat">Certificate</span>
+        <h3 id="cert-modal-title"></h3>
+        <p class="modal-desc" id="cert-modal-issuer"></p>
+        <div class="modal-cols cert-facts">
+          <div class="modal-block">
+            <h4>Issued</h4>
+            <p id="cert-modal-date"></p>
+          </div>
+          <div class="modal-block">
+            <h4>Credential ID</h4>
+            <p id="cert-modal-credential"></p>
+          </div>
+        </div>
+        <div class="modal-actions" id="cert-modal-actions"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></symbol>
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4"/><path d="m6 10 6-6 6 6"/></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.12.68-3.78-1.33-3.78-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.49-.28-5.11-1.24-5.11-5.54 0-1.22.44-2.22 1.16-3-.12-.29-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.61 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.98.72.78 1.16 1.78 1.16 3 0 4.31-2.63 5.26-5.13 5.53.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></symbol>
+      <symbol id="icon-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.72.98.99-3.63-.24-.37a9.8 9.8 0 0 1-1.5-5.23 9.83 9.83 0 0 1 16.79-6.95 9.77 9.77 0 0 1 2.88 6.96c0 5.42-4.42 9.82-9.83 9.82M20.52 3.45A11.75 11.75 0 0 0 12.05 0C5.5 0 .17 5.32.17 11.87c0 2.09.55 4.13 1.59 5.93L.07 24l6.35-1.67a11.9 11.9 0 0 0 5.63 1.44h.01c6.54 0 11.87-5.33 11.87-11.88 0-3.17-1.24-6.15-3.41-8.44"/></symbol>
+      <symbol id="icon-twitter" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.06-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></symbol>
+      <symbol id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5 8.5 8.5 0 1 0 20.5 14.3Z"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+      <symbol id="icon-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.4v.1"/></symbol>
+      <symbol id="icon-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m21.5 2.5-7 19-3.6-8.4L2.5 9.5l19-7Z"/><path d="M21.5 2.5 10.9 13.1"/></symbol>
+      <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 13.8 9l5.5 1.8-5.5 1.8L12 18.2l-1.8-5.6L4.7 10.8 10.2 9 12 3.5Z"/><path d="M19 2.5v3M17.5 4h3M5 18.5v3M3.5 20h3"/></symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11.5"/><path d="m7 10.5 5 5 5-5"/><path d="M4.5 20.5h15"/></symbol>
+      <symbol id="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10.5 13.5"/><path d="M19 14.5v4a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 18.5v-12A1.5 1.5 0 0 1 5.5 5h4"/></symbol>
+      <symbol id="icon-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+      <symbol id="icon-browser" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.7h.01M9.3 6.7h.01M12.1 6.7h.01"/></symbol>
+      <symbol id="icon-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20.5c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></symbol>
+      <symbol id="icon-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.3 11.2A1.6 1.6 0 0 0 8.9 16.5h8.7a1.6 1.6 0 0 0 1.6-1.3L21 7H6"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17.5" cy="20" r="1.2"/></symbol>
+      <symbol id="icon-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.8-9 4.8-9-4.8L12 3Z"/><path d="m3 12 9 4.8 9-4.8"/><path d="m3 16.5 9 4.8 9-4.8"/></symbol>
+      <symbol id="icon-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4"/></symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 20 6v6c0 4.8-3.4 8.2-8 9.4C7.4 20.2 4 16.8 4 12V6l8-3.2Z"/><path d="m8.7 12 2.3 2.4 4.5-4.7"/></symbol>
+      <symbol id="icon-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="7" rx="2"/><rect x="3" y="13.5" width="18" height="7" rx="2"/><path d="M7 7h.01M7 17h.01"/></symbol>
+      <symbol id="icon-api" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8 4 12l4 4M16 8l4 4-4 4M13.5 5.5l-3 13"/></symbol>
+      <symbol id="icon-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/><path d="M4 11.5v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.8a4 4 0 1 1 8 0v2.7"/><path d="M12 14.5v2.5"/></symbol>
+      <symbol id="icon-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5L10 19H5v-5L14.5 4.5Z"/><path d="m12.5 6.5 5 5M4 20.5h16"/></symbol>
+      <symbol id="icon-bug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7.5" width="10" height="11" rx="5"/><path d="M9.5 7.5V6a2.5 2.5 0 0 1 5 0v1.5M12 11v7M7 11H3.5M20.5 11H17M7.5 16l-3 2M16.5 16l3 2M7.5 8.5l-3-2M16.5 8.5l3-2"/></symbol>
+      <symbol id="icon-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 4.5 14H11l-1 7.5L19.5 10H13l0-7.5Z"/></symbol>
+      <symbol id="icon-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.11a1.7 1.7 0 0 0-1.11-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.11a1.7 1.7 0 0 0 1.55-1.11 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.11a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.11a1.7 1.7 0 0 0-1.55 1Z"/></symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+      <symbol id="icon-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5M13.2 4.5l-2.4 15"/></symbol>
+      <symbol id="icon-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h10.2a3.8 3.8 0 0 0 .5-7.57A5.6 5.6 0 0 0 6.8 9.9 4.3 4.3 0 0 0 7 18.5Z"/></symbol>
+      <symbol id="icon-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol>
+      <symbol id="icon-flow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M8.4 8.2l7.2 7.6M18 8.4v7.2"/></symbol>
+      <symbol id="icon-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15.5" r="4"/><path d="m10.8 12.7 8.6-8.6M16.5 6.9l2.7 2.7M14 9.4l2.7 2.7"/></symbol>
+      <symbol id="icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 20c.7-3.6 3.2-5.4 5.5-5.4s4.8 1.8 5.5 5.4"/><path d="M15.5 5.8a3 3 0 0 1 0 5.4M17 14.8c1.8.5 3 2.1 3.5 4.4"/></symbol>
+      <symbol id="icon-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V5M4 20h16"/><path d="M8 16v-4M12.5 16V8M17 16v-6"/></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4M16 3.5v4"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17.2h.01M12 17.2h.01"/></symbol>
+      <symbol id="icon-boxes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 4.5 2.5L12 8 7.5 5.5 12 3Z"/><path d="M7.5 5.5v5L12 13l4.5-2.5v-5M12 8v5"/><path d="m5 13 4 2.2L5 17.5 1 15.3 5 13ZM19 13l4 2.3-4 2.2-4-2.2 4-2.3Z"/><path d="M1 15.3v4.2L5 22l4-2.5v-4.2M15 15.3v4.2l4 2.5 4-2.5v-4.2"/></symbol>
+      <symbol id="icon-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></symbol>
+      <symbol id="icon-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15.5c5.5-2.8 8-7.6 7.2-12.2C14.6 2.5 9.8 5 7 10.5"/><path d="m7 10.5 6.5 6.5M8.8 14.2 5 18l1 1 3.8-3.8"/><path d="M5.5 16.5c-1.6.4-2.5 1.9-2.5 4 2.1 0 3.6-.9 4-2.5"/><circle cx="15.5" cy="8.5" r="1.6"/></symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4.5 4.5v12.5H6v-17Z"/><path d="M14 3.5V8h4.5M9 12h6M9 15.5h6"/></symbol>
+      <symbol id="icon-git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6" r="2.5"/><circle cx="17.5" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M9 6h6M7.5 8.4 10.6 15M16.5 8.4 13.4 15"/></symbol>
+      <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9S14.6 18.4 12 21c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3Z"/></symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.5l3.5 2"/></symbol>
+    </defs>
+  </svg>
+
+  <noscript>
+    <p style="position:fixed;bottom:0;left:0;right:0;padding:14px;background:#C98A4B;color:#14150F;text-align:center;font-size:13px;z-index:9000">
+      JavaScript is required for the interactive portfolio experience. Please enable it, or email Shaheer directly.
+    </p>
+  </noscript>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script type="module" src="assets/js/hero3d.js"></script>
+  <script type="module" src="assets/js/skills3d.js"></script>
+  <script type="module" src="assets/js/arch3d.js"></script>
+  <script type="module" src="assets/js/services3d.js"></script>
+  <script type="module" src="assets/js/process3d.js"></script>
+</body>
+</html>

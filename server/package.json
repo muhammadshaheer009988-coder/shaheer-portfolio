@@ -1,0 +1,16 @@
+{
+  "name": "muhammad-shaheer-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Luxury 3D portfolio for Muhammad Shaheer with a zero-dependency Node backend (node:http + node:sqlite).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node test/api.test.js",
+    "reset-admin": "node index.js --reset-admin"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
